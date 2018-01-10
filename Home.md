@@ -1,2 +1,1 @@
-![](https://github.com/mdecaire/finalProject-SchoolDatabase/repo pics/database screen shot.png)Welcome to the finalProject-SchoolDatabase wiki!
-![Screen Shot of the first page](repo pics/database screen shot.PNG)
+This is a small program that adds, updates, finds, and delete student information. It was a school project to help us learn hash maps. Here is the initial ![Start up GUI for school database](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/database%20screen%20shot.PNG)screen.  
