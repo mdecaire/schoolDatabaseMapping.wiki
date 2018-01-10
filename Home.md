@@ -2,3 +2,6 @@ This is a small program that adds, updates, finds, and delete student informatio
 
 Each drop-down selection allows you to modify a student record.
 ![drop down of initial screen](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/drop%20down.PNG)
+
+If "update" is selected in the student number the person can add select a letter grade from another drop down.
+![grade drop down](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/dropdown%20panel%20for%20grades.PNG)
