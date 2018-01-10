@@ -11,6 +11,6 @@ Once a letter grade has been selected a choice of how many credit hours can then
 ![drop down  credit hours](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/dropdown%20panel%20for%20credit%20hours.PNG)
 
 Once a students information has been added, a screen showing the new GPA is shown. 
-https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/roundedStudentAverage.PNG
+![final student information](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/roundedStudentAverage.PNG)
 
 Please note: There are built-in error screens but they are not shown in order to keep things simple.
