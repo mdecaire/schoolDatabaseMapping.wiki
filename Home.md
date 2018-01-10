@@ -9,3 +9,5 @@ If "update" is selected in the student number the person can add select a letter
 
 Once a letter grade has been selected a choice of how many credit hours can then me made.
 ![drop down  credit hours](https://github.com/mdecaire/finalProject-SchoolDatabase/blob/master/repo%20pics/dropdown%20panel%20for%20credit%20hours.PNG)
+
+Once a students information has been added, a screen showing the new GPA is shown. 
