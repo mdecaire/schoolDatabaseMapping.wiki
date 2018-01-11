@@ -1,3 +1,3 @@
-Added all source code.
-Added readme with detailed explanation.
-Added .jar file.
+* Added all source code.
+* Added readme with detailed explanation.
+* Added .jar file.
